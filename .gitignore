@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+results/
+logs/
+wandb/
+*.tar
+*.csv
