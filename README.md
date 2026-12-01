@@ -1,5 +1,10 @@
 # Rumour Detection on PHEME with BERT, RoBERTa and DistilBERT
 
+<a href="https://faizarashid-ai.github.io/Evaluating-BERT-based-language-models-for-detecting-misinformation/"><img src="assets/page_preview.png" alt="Preview of the interactive project page. Click to open it." width="100%"></a>
+
+**[Open the interactive project page](https://faizarashid-ai.github.io/Evaluating-BERT-based-language-models-for-detecting-misinformation/)** with the 3D results chart and a step-by-step view of how it works.
+
+
 Fine-tuning and comparing three transformer models for rumour detection on Twitter, following the setup of:
 
 > R. Anggrainingsih, G. M. Hassan and A. Datta, "Evaluating BERT-based language models for detecting misinformation", *Neural Computing and Applications*, 37, 9937 to 9968 (2025). [Paper](https://link.springer.com/article/10.1007/s00521-025-11101-z)
